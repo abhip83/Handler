@@ -1,8 +1,8 @@
 from datetime import datetime, timezone
 
 from sqlalchemy import String, Text, Float, DateTime
-from sqlalchemy.orm import Mapped, mapped_column
 
+from sqlalchemy.orm import Mapped, mapped_column, relationship
 from app.db.database import Base
 
 
@@ -147,4 +147,11 @@ class Email(Base):
         DateTime(timezone=True),
         nullable=False,
         default=lambda: datetime.now(timezone.utc),
+    )
+
+    workflow = relationship(
+    "Workflow",
+    back_populates="email",
+    uselist=False,
+    
     )

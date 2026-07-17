@@ -7,7 +7,7 @@ from app.db.database import Base, engine
 
 from app.models.email import Email
 from app.models.workflow import Workflow
-
+from app.models.task import Task
 
 Base.metadata.create_all(bind=engine)
 

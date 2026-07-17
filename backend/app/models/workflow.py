@@ -2,8 +2,8 @@ from datetime import datetime, timezone
 from uuid import uuid4
 
 from sqlalchemy import DateTime, ForeignKey, String
-from sqlalchemy.orm import Mapped, mapped_column
-
+from sqlalchemy.orm import Mapped, mapped_column, relationship
+from sqlalchemy.orm import relationship
 from app.db.database import Base
 
 
@@ -21,6 +21,11 @@ class Workflow(Base):
         String,
         ForeignKey("emails.id"),
         nullable=False,
+    )
+
+    email = relationship(
+    "Email",
+    back_populates="workflow",
     )
 
     # Workflow execution state
@@ -58,3 +63,10 @@ class Workflow(Base):
         default=lambda: datetime.now(timezone.utc),
         onupdate=lambda: datetime.now(timezone.utc),
     )
+
+    # Relationship to tasks
+    tasks = relationship(
+    "Task",
+    back_populates="workflow",
+    cascade="all, delete-orphan",
+)
