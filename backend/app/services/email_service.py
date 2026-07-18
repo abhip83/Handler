@@ -87,8 +87,9 @@ class EmailService:
         # STEP 6: Automatically create workflow
         workflow = self.workflow_service.create_workflow(
             email_id=saved_email.id,
+            action=saved_email.action,
         )
-
+        
         print("========== WORKFLOW CREATED ==========")
         print(f"Workflow ID: {workflow.id}")
         print(f"Status: {workflow.status}")

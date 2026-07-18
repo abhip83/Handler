@@ -1,23 +1,35 @@
 from app.models.workflow import Workflow
 from app.repositories.workflow_repository import WorkflowRepository
-
+from app.services.task_generator import TaskGenerator
+# from backend.app.schemas import workflow
 
 class WorkflowService:
 
     def __init__(self, db):
         self.db = db
 
-    def create_workflow(self, email_id: str):
+    def create_workflow(
+    self,
+    email_id: str,
+    action: str,
+    ):
 
         workflow = Workflow(
-            email_id=email_id,
-            status="pending",
+        email_id=email_id,
+        status="pending",
         )
 
-        return WorkflowRepository.create(
-            self.db,
-            workflow,
+        workflow = WorkflowRepository.create(
+        self.db,
+        workflow,
         )
+
+        TaskGenerator(self.db).generate(
+        workflow_id=workflow.id,
+        action=action,
+        )
+
+        return workflow
 
     def get_all(self):
         return WorkflowRepository.get_all(self.db)
