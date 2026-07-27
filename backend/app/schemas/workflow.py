@@ -2,16 +2,18 @@ from datetime import datetime
 
 from pydantic import BaseModel
 
+from app.core.enums import WorkflowStatus
+
 
 class WorkflowStatusUpdate(BaseModel):
-    status: str
+    status: WorkflowStatus
 
 
 class WorkflowResponse(BaseModel):
     id: str
     email_id: str
 
-    status: str
+    status: WorkflowStatus
 
     assigned_to: str | None = None
 
