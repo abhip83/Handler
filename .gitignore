@@ -4,3 +4,34 @@ __pycache__/
 .env
 .vscode/
 .pytest_cache/
+*.db
+
+.env.*
+!.env.example
+
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+dist/
+.turbo/
+coverage/
+*.tsbuildinfo
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local databases
+*.db
+
+# Editor
+.vscode/

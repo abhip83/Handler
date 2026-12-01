@@ -1,0 +1,404 @@
+{
+  "emails": [
+    {
+      "id": 1,
+      "category": "quote_request",
+      "subject": "Rate Request – FCL Shanghai to Los Angeles, 2x40HC",
+      "from": "linda.chen@brightwaretoys.com",
+      "to": "quotes@pacificfreightsolutions.com",
+      "body": "Hi team,\n\nCould you send us a rate for 2x40HC from Shanghai to Los Angeles, cargo ready around July 20? Commodity is plastic toys, no hazmat. Please include ocean freight, THC both ends, and any expected surcharges.\n\nThanks,\nLinda"
+    },
+    {
+      "id": 2,
+      "category": "quote_request",
+      "subject": "Quote Needed – LTL Chicago to Dallas",
+      "from": "mrichards@midwestparts.com",
+      "to": "sales@apexlogisticsgroup.com",
+      "body": "Hello,\n\nWe have a shipment of 4 pallets (each 48x40x48, ~600 lbs) going from our Chicago warehouse to a customer in Dallas, TX. Freight class is 85. Need a quote for standard LTL service, no liftgate required on either end.\n\nBest,\nMark Richards"
+    },
+    {
+      "id": 3,
+      "category": "quote_request",
+      "subject": "RE: Air Freight Quote – Frankfurt to JFK",
+      "from": "sophie.b@eurotechcomponents.de",
+      "to": "ops@transatlanticair-cargo.com",
+      "body": "Hi,\n\nFollowing up on our call — please send pricing for 850kg / 4 CBM of electronic components moving from Frankfurt (FRA) to JFK, door to airport. We need transit under 5 days if possible.\n\nRegards,\nSophie"
+    },
+    {
+      "id": 4,
+      "category": "quote_request",
+      "subject": "Quote Request: Reefer Container Miami to Rotterdam",
+      "from": "jorge.alvarado@tropicexports.com",
+      "to": "rates@atlanticoceanlines.com",
+      "body": "Good afternoon,\n\nRequesting a quote for one 40' reefer container, Miami to Rotterdam, carrying frozen seafood, set point -18C. Cargo will be ready the first week of August. Please advise transit time and all-in cost.\n\nThank you,\nJorge"
+    },
+    {
+      "id": 5,
+      "category": "quote_request",
+      "subject": "Trucking Quote – Flatbed, Houston to Denver",
+      "from": "dispatch@lonestarsteelworks.com",
+      "to": "quotes@centralplainscarriers.com",
+      "body": "Hi,\n\nWe need a flatbed quote for one load of structural steel beams, 42ft long, approx 38,000 lbs, from our Houston yard to a job site in Denver. Pickup flexible next week. Please include tarping if needed.\n\nThanks,\nDispatch – Lone Star Steelworks"
+    },
+    {
+      "id": 6,
+      "category": "quote_request",
+      "subject": "Quote – FCL Import Vietnam to Long Beach",
+      "from": "purchasing@homegoodsdirect.com",
+      "to": "import@westcoastforwarding.com",
+      "body": "Hello,\n\nPlease quote 1x20GP from Ho Chi Minh City to Long Beach, general household goods, non-hazmat, cargo ready end of month. Need door delivery to our DC in Ontario, CA including drayage.\n\nBest regards,\nPriya Menon"
+    },
+    {
+      "id": 7,
+      "category": "quote_request",
+      "subject": "Domestic LTL Rate Request – Multiple Lanes",
+      "from": "logistics@greenvalleyfoods.com",
+      "to": "pricing@nationwideltl.com",
+      "body": "Hi team,\n\nWe'd like updated LTL rates for the following lanes: Atlanta–Charlotte, Atlanta–Nashville, and Atlanta–Orlando. Average shipment is 2-3 pallets, class 70, dry goods. Please send a rate sheet if available.\n\nThanks,\nGreen Valley Foods Logistics"
+    },
+    {
+      "id": 8,
+      "category": "quote_request",
+      "subject": "Quote Request – Project Cargo, Oversized Equipment",
+      "from": "t.morrison@heavyindustrialsvc.com",
+      "to": "projects@globalheavylift.com",
+      "body": "Hello,\n\nWe have a generator unit measuring 12ft x 8ft x 9ft, weighing 22,000 kg, that needs to move from our facility in Baton Rouge to a port for export to Lagos, Nigeria. Please advise on permits needed and provide a quote including inland transport and ocean freight.\n\nRegards,\nTom Morrison"
+    },
+    {
+      "id": 9,
+      "category": "quote_request",
+      "subject": "Air Export Quote – Los Angeles to Sydney",
+      "from": "exports@sunsetapparel.com",
+      "to": "quotes@pacrimaircargo.com",
+      "body": "Hi,\n\nRequesting a quote for 1,200kg of apparel (12 cartons on 2 pallets) from LAX to Sydney (SYD), door to door. Time-sensitive, need it there within a week of pickup.\n\nThanks,\nExports Team – Sunset Apparel"
+    },
+    {
+      "id": 10,
+      "category": "quote_request",
+      "subject": "RFQ – Dedicated Truckload Lane, Weekly",
+      "from": "supplychain@primebeverageco.com",
+      "to": "sales@interstatetrucklines.com",
+      "body": "Hello,\n\nWe're looking to set up a dedicated weekly truckload lane from our plant in Fort Worth, TX to a distribution center in Memphis, TN. Dry van, 42,000 lbs average, Tuesdays and Fridays. Could you provide a lane rate and discuss capacity commitments?\n\nBest,\nSupply Chain Team"
+    },
+    {
+      "id": 11,
+      "category": "quote_request",
+      "subject": "Quote for Container Drayage – Port of Savannah",
+      "from": "ops@carolinaimports.com",
+      "to": "drayage@ports2doorlogistics.com",
+      "body": "Hi,\n\nNeed drayage pricing for containers arriving at Port of Savannah, moving to our warehouse in Spartanburg, SC (about 210 miles). Volume is roughly 6 containers per month, mix of 20' and 40'.\n\nThanks,\nCarolina Imports Ops"
+    },
+    {
+      "id": 12,
+      "category": "quote_request",
+      "subject": "Quote Request – Bonded Warehouse & Customs Clearance",
+      "from": "k.tanaka@nipponelectronics-us.com",
+      "to": "info@bordertobrokerlogistics.com",
+      "body": "Hello,\n\nWe're importing electronics components from Japan via ocean freight into the Port of Oakland and need a quote covering customs clearance, bonded warehousing (approx 2 weeks storage), and final delivery to San Jose, CA.\n\nBest regards,\nKenji Tanaka"
+    },
+    {
+      "id": 13,
+      "category": "shipment_status",
+      "subject": "Status Update Needed – PO# 88213, Container MSCU7712345",
+      "from": "amanda.f@retailsourcedirect.com",
+      "to": "customerservice@globalcarrierline.com",
+      "body": "Hi,\n\nCan you provide an update on container MSCU7712345? It was supposed to arrive at the Port of Newark last Friday but I don't see it reflected in the tracking portal yet.\n\nThanks,\nAmanda"
+    },
+    {
+      "id": 14,
+      "category": "shipment_status",
+      "subject": "Where is my shipment? Tracking# 4471029938",
+      "from": "r.patel@quickbuildsupply.com",
+      "to": "support@nationalfreightexpress.com",
+      "body": "Hello,\n\nFollowing up on tracking number 4471029938. It shows \"in transit\" since Tuesday with no further scans. Our customer is asking for an ETA. Please advise.\n\nThanks,\nRaj"
+    },
+    {
+      "id": 15,
+      "category": "shipment_status",
+      "subject": "RE: Delay Notification – Booking# BKNG55201",
+      "from": "ops@harborviewseafood.com",
+      "to": "notifications@bluewaveshipping.com",
+      "body": "Hi,\n\nThank you for the notice about the delay on booking BKNG55201. Can you confirm the new estimated departure date and whether this affects our reefer plug availability?\n\nRegards,\nHarborview Seafood Ops"
+    },
+    {
+      "id": 16,
+      "category": "shipment_status",
+      "subject": "POD Confirmation Needed – Delivery #90144",
+      "from": "billing@fastcartrucking.com",
+      "to": "ap@midstateretail.com",
+      "body": "Hello,\n\nOur records show delivery #90144 was completed on 7/2, but we haven't received a signed POD from your receiving team. Could you confirm receipt so we can close out billing?\n\nThanks,\nFast Car Trucking"
+    },
+    {
+      "id": 17,
+      "category": "shipment_status",
+      "subject": "Container Stuck at Customs – Need Update",
+      "from": "j.oliveira@brazilcoffeeimports.com",
+      "to": "clearance@gatewaycustomsbrokers.com",
+      "body": "Hi,\n\nOur container (TCLU9982104) has been sitting at customs in Santos for 5 days. Can you check on the hold reason and let us know what documents, if any, are missing?\n\nThank you,\nJoão"
+    },
+    {
+      "id": 18,
+      "category": "shipment_status",
+      "subject": "Shipment Status Inquiry – SO# 33218",
+      "from": "orders@campusbookdepot.com",
+      "to": "cs@regionalparceldelivery.com",
+      "body": "Hi,\n\nWanted to check on the status of SO# 33218. Our tracking shows it left the origin facility 3 days ago but hasn't updated since. Please advise.\n\nBest,\nCampus Book Depot"
+    },
+    {
+      "id": 19,
+      "category": "shipment_status",
+      "subject": "Vessel Schedule Change – Booking BK-88823",
+      "from": "notifications@oceanlinercarriers.com",
+      "to": "exports@westernagriexports.com",
+      "body": "Dear Customer,\n\nPlease be advised that vessel \"Pacific Voyager\" has been delayed and the new ETD from Long Beach is now July 14 (previously July 10). Please adjust cargo delivery to terminal accordingly.\n\nRegards,\nOcean Liner Carriers"
+    },
+    {
+      "id": 20,
+      "category": "shipment_status",
+      "subject": "Missing Scan – Shipment Not Updating",
+      "from": "c.murphy@boutiquehomegoods.com",
+      "to": "support@swiftlinelogistics.com",
+      "body": "Hello,\n\nOur shipment (BOL# 776215) hasn't had a tracking update in 48 hrs. Last scan shows it at your Memphis hub. Can someone check if it's still moving?\n\nThanks,\nClaire"
+    },
+    {
+      "id": 21,
+      "category": "shipment_status",
+      "subject": "RE: Damaged Freight – Claim Reference Needed",
+      "from": "receiving@ironworksmfg.com",
+      "to": "claims@allroadcarriers.com",
+      "body": "Hi,\n\nFollowing up on the shipment received yesterday (PRO# 5563321) — two pallets arrived with visible crush damage. Please send the claim form and let us know next steps.\n\nThanks,\nReceiving – Ironworks Mfg"
+    },
+    {
+      "id": 22,
+      "category": "shipment_status",
+      "subject": "Update on Air Shipment AWB 176-88213456",
+      "from": "v.ivanova@balticimportexport.com",
+      "to": "cs@skylineaircargo.com",
+      "body": "Hi,\n\nCould you confirm the current status of AWB 176-88213456? It was scheduled to land at ORD yesterday morning but we haven't received confirmation it cleared customs.\n\nBest,\nValentina"
+    },
+    {
+      "id": 23,
+      "category": "shipment_status",
+      "subject": "ETA Confirmation Request – Container HLXU4432109",
+      "from": "procurement@buildrightconstruction.com",
+      "to": "tracking@evergreenlines.com",
+      "body": "Hello,\n\nCould you confirm the current ETA for container HLXU4432109 at the Port of Houston? We need to schedule drayage and want to avoid demurrage.\n\nThanks,\nBuildright Procurement"
+    },
+    {
+      "id": 24,
+      "category": "shipment_status",
+      "subject": "Shipment Delivered Early – Confirmation Needed",
+      "from": "d.sanders@midwestautoparts.com",
+      "to": "dispatch@heartlandcarriers.com",
+      "body": "Hi,\n\nWe noticed load #22190 was delivered a day early to our Kansas City facility. Can you confirm this was intentional and not a routing error meant for another customer?\n\nThanks,\nDave"
+    },
+    {
+      "id": 25,
+      "category": "booking_request",
+      "subject": "Booking Request – 1x40HC, Shenzhen to Long Beach",
+      "from": "exports@brightledsolutions.com",
+      "to": "bookings@transpacificshippingline.com",
+      "body": "Hi,\n\nPlease book 1x40HC container, Shenzhen to Long Beach, cargo ready July 18. Commodity: LED fixtures, HS code 9405.40. Please confirm sailing schedule and booking number once available.\n\nThanks,\nBright LED Solutions"
+    },
+    {
+      "id": 26,
+      "category": "booking_request",
+      "subject": "Truckload Booking – Dry Van, Atlanta to Miami",
+      "from": "shipping@southeastdistribution.com",
+      "to": "dispatch@peachstatecarriers.com",
+      "body": "Hello,\n\nNeed to book a dry van for pickup this Thursday from our Atlanta DC to a customer in Miami. 40,000 lbs, dry goods, no special handling. Please confirm truck availability and pickup window.\n\nThanks,\nSoutheast Distribution Shipping"
+    },
+    {
+      "id": 27,
+      "category": "booking_request",
+      "subject": "Booking Confirmation Request – Reefer, Salinas to Chicago",
+      "from": "logistics@freshfieldsproduce.com",
+      "to": "ops@coldchaincarriers.com",
+      "body": "Hi,\n\nWe'd like to book a reefer truck from our Salinas facility to Chicago, pickup Monday, set point 34F, produce (lettuce/leafy greens). Please confirm and send booking confirmation with driver contact info.\n\nThanks,\nFresh Fields Produce Logistics"
+    },
+    {
+      "id": 28,
+      "category": "booking_request",
+      "subject": "Ocean Booking Request – LCL Rotterdam to New York",
+      "from": "sales@dutchdesignfurniture.nl",
+      "to": "lclbookings@euroatlanticfreight.com",
+      "body": "Hello,\n\nPlease book LCL space for 3.5 CBM / 480kg of furniture from Rotterdam to New York, cargo ready next Wednesday. Please confirm cutoff dates and consolidation schedule.\n\nBest regards,\nDutch Design Furniture"
+    },
+    {
+      "id": 29,
+      "category": "booking_request",
+      "subject": "Air Freight Booking – Miami to Bogotá",
+      "from": "exports@floridaflowerexports.com",
+      "to": "cargo@andesaircargo.com",
+      "body": "Hi,\n\nNeed to book air cargo space for 900kg of fresh cut flowers, Miami to Bogotá, departing this Friday. Perishable, needs cold chain handling on tarmac. Please confirm space and flight details.\n\nThanks,\nFlorida Flower Exports"
+    },
+    {
+      "id": 30,
+      "category": "booking_request",
+      "subject": "Booking Request – Intermodal Rail, Chicago to Los Angeles",
+      "from": "intermodal@midwestmanufacturing.com",
+      "to": "bookings@transcontinentalrail.com",
+      "body": "Hello,\n\nPlease book 2 intermodal containers (53ft) from our Chicago ramp to Los Angeles, load date next Monday. General merchandise, no hazmat. Please send booking confirmation and container numbers.\n\nThanks,\nMidwest Manufacturing Intermodal Team"
+    },
+    {
+      "id": 31,
+      "category": "booking_request",
+      "subject": "Flatbed Booking – Steel Coils, Pittsburgh to Cleveland",
+      "from": "shipping@alleghenysteel.com",
+      "to": "dispatch@greatlakesflatbedco.com",
+      "body": "Hi,\n\nRequesting to book a flatbed for 3 steel coils (total weight ~44,000 lbs) from Pittsburgh to Cleveland, pickup this Wednesday. Need coil racks and tarps. Please confirm.\n\nThanks,\nAllegheny Steel Shipping"
+    },
+    {
+      "id": 32,
+      "category": "booking_request",
+      "subject": "Booking Request – Hazmat Tanker, Houston to New Orleans",
+      "from": "logistics@gulfchemsupply.com",
+      "to": "bookings@chemhaulcarriers.com",
+      "body": "Hello,\n\nWe need to book a tanker for Class 3 flammable liquid, UN1993, from Houston to New Orleans. Pickup Friday. Please confirm driver hazmat certification and provide booking number.\n\nThanks,\nGulf Chem Supply Logistics"
+    },
+    {
+      "id": 33,
+      "category": "booking_request",
+      "subject": "Booking Confirmation Needed – Booking Ref BK772341",
+      "from": "exports@anatoliantextiles.com.tr",
+      "to": "bookings@meditlines.com",
+      "body": "Hi,\n\nJust checking in on booking BK772341 (1x20GP, Izmir to Baltimore) — could you confirm this is finalized and send the vessel/voyage details along with the cutoff date?\n\nRegards,\nAnatolian Textiles Export Team"
+    },
+    {
+      "id": 34,
+      "category": "booking_request",
+      "subject": "Booking Request – LTL Pickup Tomorrow",
+      "from": "warehouse@urbanhomeaccents.com",
+      "to": "pickup@expressfreightnetwork.com",
+      "body": "Hi,\n\nPlease schedule an LTL pickup for tomorrow between 9am–3pm at our warehouse (2 pallets, class 100, 850 lbs total) going to Denver, CO. Dock is available, liftgate not needed.\n\nThanks,\nUrban Home Accents Warehouse"
+    },
+    {
+      "id": 35,
+      "category": "document_request",
+      "subject": "Request for Bill of Lading – Shipment #55210",
+      "from": "accounting@westfieldretailgroup.com",
+      "to": "docs@nationalfreightexpress.com",
+      "body": "Hi,\n\nCould you send us a copy of the signed bill of lading for shipment #55210? We need it for our internal audit records.\n\nThanks,\nWestfield Retail Group Accounting"
+    },
+    {
+      "id": 36,
+      "category": "document_request",
+      "subject": "Certificate of Origin Needed – Container TCNU5528817",
+      "from": "exports@andeancoffeetraders.com",
+      "to": "docs@meditlines.com",
+      "body": "Hello,\n\nPlease send the certificate of origin for the shipment in container TCNU5528817. Our customer's customs broker in Hamburg needs it before the vessel arrives.\n\nBest regards,\nAndean Coffee Traders"
+    },
+    {
+      "id": 37,
+      "category": "document_request",
+      "subject": "Request: Commercial Invoice & Packing List",
+      "from": "importing@nordicappliancegroup.se",
+      "to": "docteam@globalcarrierline.com",
+      "body": "Hi,\n\nCould you resend the commercial invoice and packing list for our shipment booked under reference GCL-88213? Our previous copy was misplaced during internal filing.\n\nThanks,\nNordic Appliance Group"
+    },
+    {
+      "id": 38,
+      "category": "document_request",
+      "subject": "Proof of Delivery Request – Multiple Shipments",
+      "from": "ap@brightpathretailers.com",
+      "to": "billing@interstatetrucklines.com",
+      "body": "Hello,\n\nWe need signed PODs for the following PRO numbers before we can process payment: 559812, 559833, and 559847. Please send at your earliest convenience.\n\nThanks,\nBrightpath Retailers AP Team"
+    },
+    {
+      "id": 39,
+      "category": "document_request",
+      "subject": "Dangerous Goods Declaration – Needed Before Departure",
+      "from": "compliance@advancedbatterytech.com",
+      "to": "docs@skylineaircargo.com",
+      "body": "Hi,\n\nPlease send the completed dangerous goods declaration for our lithium battery shipment (AWB 176-99201122) prior to tomorrow's flight departure. We need to confirm it matches our packaging documentation.\n\nThanks,\nCompliance – Advanced Battery Tech"
+    },
+    {
+      "id": 40,
+      "category": "document_request",
+      "subject": "Insurance Certificate Request – Cargo Value $85,000",
+      "from": "riskmanagement@luxuryhomeimports.com",
+      "to": "insurance@atlanticoceanlines.com",
+      "body": "Hello,\n\nCould you issue a cargo insurance certificate for our shipment valued at $85,000 USD, covering the container moving from Genoa to Miami? We need it for our bank's letter of credit requirements.\n\nRegards,\nRisk Management – Luxury Home Imports"
+    },
+    {
+      "id": 41,
+      "category": "document_request",
+      "subject": "Request for Weight & Inspection Certificate",
+      "from": "qualitycontrol@steelworksinternational.com",
+      "to": "docs@greatlakesflatbedco.com",
+      "body": "Hi,\n\nPlease send the weight ticket and inspection certificate for the steel coil shipment delivered yesterday. Needed for our QC file and customer documentation.\n\nThanks,\nQuality Control – Steelworks International"
+    },
+    {
+      "id": 42,
+      "category": "document_request",
+      "subject": "Customs Entry Documents – Entry #F1234567890",
+      "from": "k.tanaka@nipponelectronics-us.com",
+      "to": "entries@bordertobrokerlogistics.com",
+      "body": "Hello,\n\nCould you send a copy of the finalized customs entry (Entry #F1234567890) along with the duty payment confirmation? We need this for our import compliance records.\n\nBest regards,\nKenji Tanaka"
+    },
+    {
+      "id": 43,
+      "category": "unrelated",
+      "subject": "Office Holiday Party – Save the Date!",
+      "from": "hr@apexlogisticsgroup.com",
+      "to": "all-staff@apexlogisticsgroup.com",
+      "body": "Hi everyone,\n\nMark your calendars — our annual holiday party will be held December 12th at the downtown convention center. More details to follow, including RSVP instructions.\n\nThanks,\nHR Team"
+    },
+    {
+      "id": 44,
+      "category": "unrelated",
+      "subject": "Your Amazon Order Has Shipped",
+      "from": "shipment-tracking@amazon.com",
+      "to": "linda.chen@brightwaretoys.com",
+      "body": "Hi Linda,\n\nYour recent order (#112-8823145-9982) has shipped and is on its way. Track your package using the link in your account.\n\nThanks for shopping with us!\nAmazon"
+    },
+    {
+      "id": 45,
+      "category": "unrelated",
+      "subject": "Reminder: Timesheet Submission Due Friday",
+      "from": "payroll@centralplainscarriers.com",
+      "to": "dispatch@centralplainscarriers.com",
+      "body": "Hi team,\n\nThis is a reminder that all timesheets for this pay period are due by end of day Friday. Please submit through the portal to avoid payment delays.\n\nThanks,\nPayroll Department"
+    },
+    {
+      "id": 46,
+      "category": "unrelated",
+      "subject": "Newsletter: 5 Tips for Better Work-Life Balance",
+      "from": "newsletter@wellnessdaily.com",
+      "to": "t.morrison@heavyindustrialsvc.com",
+      "body": "Hi Tom,\n\nThis week's newsletter covers five simple strategies to improve your work-life balance, including tips on time-blocking and setting boundaries with email.\n\nRead more inside!\nWellness Daily Team"
+    },
+    {
+      "id": 47,
+      "category": "unrelated",
+      "subject": "Congratulations on Your Work Anniversary!",
+      "from": "notifications@linkedin.com",
+      "to": "sophie.b@eurotechcomponents.de",
+      "body": "Hi Sophie,\n\nCongratulations on celebrating 3 years at Eurotech Components! Share the moment with your network.\n\nThe LinkedIn Team"
+    },
+    {
+      "id": 48,
+      "category": "unrelated",
+      "subject": "IT Maintenance Notice – Scheduled Downtime This Weekend",
+      "from": "it-support@globalcarrierline.com",
+      "to": "all-employees@globalcarrierline.com",
+      "body": "Hello,\n\nPlease be advised that our internal systems will undergo scheduled maintenance this Saturday from 10pm to 2am. Email and portal access may be temporarily unavailable.\n\nThanks,\nIT Support"
+    },
+    {
+      "id": 49,
+      "category": "unrelated",
+      "subject": "Win a Free Vacation! Click to Claim Your Prize",
+      "from": "promo@luckyvacationdeals.net",
+      "to": "r.patel@quickbuildsupply.com",
+      "body": "Congratulations! You've been selected to win a free 5-day vacation package. Click here to claim your prize before it expires!"
+    },
+    {
+      "id": 50,
+      "category": "unrelated",
+      "subject": "Team Lunch Friday – RSVP Needed",
+      "from": "office.admin@midstateretail.com",
+      "to": "billing@midstateretail.com",
+      "body": "Hi all,\n\nWe're organizing a team lunch this Friday at noon at the café down the street. Please reply by Wednesday if you'd like to join so we can get a headcount.\n\nThanks,\nOffice Admin"
+    }
+  ]
+}
